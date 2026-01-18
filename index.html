@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Колледж цифровых технологий</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Фиксированная навигация -->
+    <nav class="main-nav">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-graduation-cap"></i>
+                <span>DigitalTech College</span>
+            </div>
+            <div class="nav-menu">
+                <a href="#hero" class="nav-link active"><i class="fas fa-home"></i>Главная</a>
+                <a href="#about" class="nav-link"><i class="fas fa-info-circle"></i>О нас</a>
+                <a href="#programs" class="nav-link"><i class="fas fa-laptop-code"></i>Направления</a>
+                <a href="#advantages" class="nav-link"><i class="fas fa-star"></i>Преимущества</a>
+                <a href="#gallery" class="nav-link"><i class="fas fa-images"></i>Галерея</a>
+                <a href="#contacts" class="nav-link"><i class="fas fa-phone-alt"></i>Контакты</a>
+            </div>
+            <button class="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Герой-блок (полный экран) -->
+    <section id="hero" class="full-screen-block hero-block">
+        <div class="block-content">
+            <div class="hero-content">
+                <h1 class="hero-title">КОЛЛЕДЖ<br>ЦИФРОВЫХ<br>ТЕХНОЛОГИЙ</h1>
+                <p class="hero-subtitle">Создаем будущее вместе</p>
+                <div class="hero-buttons">
+                    <a href="#programs" class="btn btn-primary">Выбрать направление</a>
+                    <a href="#contacts" class="btn btn-secondary">Подать заявку</a>
+                </div>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number">95%</span>
+                    <span class="stat-text">Трудоустройство</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">1500+</span>
+                    <span class="stat-text">Студентов</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">50+</span>
+                    <span class="stat-text">Преподавателей</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- О колледже (блок) -->
+    <section id="about" class="full-screen-block about-block">
+        <div class="block-content">
+            <h2 class="block-title">О нашем колледже</h2>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>Миссия</h3>
+                    <p>Подготовка конкурентоспособных специалистов в области цифровых технологий, способных решать сложные задачи современного IT-рынка.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>Видение</h3>
+                    <p>Стать ведущим образовательным центром в регионе по подготовке IT-специалистов к 2025 году.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3>Ценности</h3>
+                    <p>Инновации, качество, практикоориентированность, сотрудничество с IT-индустрией.</p>
+                </div>
+            </div>
+            <div class="about-features">
+                <div class="feature-item">
+                    <i class="fas fa-calendar-alt"></i>
+                    <div>
+                        <h4>Основан в 2010</h4>
+                        <p>12 лет успешной работы</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-building"></i>
+                    <div>
+                        <h4>3 корпуса</h4>
+                        <p>Современная инфраструктура</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-handshake"></i>
+                    <div>
+                        <h4>40+ партнеров</h4>
+                        <p>IT-компании и предприятия</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Направления обучения (блок) -->
+    <section id="programs" class="full-screen-block programs-block">
+        <div class="block-content">
+            <h2 class="block-title">Направления обучения</h2>
+            <div class="programs-container">
+                <div class="program-card">
+                    <div class="program-header" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                        <i class="fas fa-code"></i>
+                        <h3>Разработка ПО</h3>
+                    </div>
+                    <div class="program-body">
+                        <ul>
+                            <li><i class="fas fa-check"></i> Java, Python, C#</li>
+                            <li><i class="fas fa-check"></i> Веб-разработка</li>
+                            <li><i class="fas fa-check"></i> Мобильные приложения</li>
+                            <li><i class="fas fa-check"></i> Базы данных</li>
+                        </ul>
+                        <div class="program-footer">
+                            <span class="duration">3 года 10 мес</span>
+                            <button class="btn-program">Подробнее</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="program-card">
+                    <div class="program-header" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>Кибербезопасность</h3>
+                    </div>
+                    <div class="program-body">
+                        <ul>
+                            <li><i class="fas fa-check"></i> Защита сетей</li>
+                            <li><i class="fas fa-check"></i> Криптография</li>
+                            <li><i class="fas fa-check"></i> Анализ угроз</li>
+                            <li><i class="fas fa-check"></i> Пентестинг</li>
+                        </ul>
+                        <div class="program-footer">
+                            <span class="duration">3 года 10 мес</span>
+                            <button class="btn-program">Подробнее</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="program-card">
+                    <div class="program-header" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                        <i class="fas fa-network-wired"></i>
+                        <h3>Сетевые технологии</h3>
+                    </div>
+                    <div class="program-body">
+                        <ul>
+                            <li><i class="fas fa-check"></i> Администрирование сетей</li>
+                            <li><i class="fas fa-check"></i> Облачные технологии</li>
+                            <li><i class="fas fa-check"></i> Виртуализация</li>
+                            <li><i class="fas fa-check"></i> DevOps</li>
+                        </ul>
+                        <div class="program-footer">
+                            <span class="duration">2 года 10 мес</span>
+                            <button class="btn-program">Подробнее</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="program-card">
+                    <div class="program-header" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                        <i class="fas fa-paint-brush"></i>
+                        <h3>Дизайн</h3>
+                    </div>
+                    <div class="program-body">
+                        <ul>
+                            <li><i class="fas fa-check"></i> UI/UX дизайн</li>
+                            <li><i class="fas fa-check"></i> Веб-дизайн</li>
+                            <li><i class="fas fa-check"></i> Графический дизайн</li>
+                            <li><i class="fas fa-check"></i> 3D-моделирование</li>
+                        </ul>
+                        <div class="program-footer">
+                            <span class="duration">2 года 10 мес</span>
+                            <button class="btn-program">Подробнее</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Преимущества (блок) -->
+    <section id="advantages" class="full-screen-block advantages-block">
+        <div class="block-content">
+            <h2 class="block-title">Наши преимущества</h2>
+            <div class="advantages-grid">
+                <div class="advantage-card">
+                    <div class="advantage-number">01</div>
+                    <h3>Практика с 1 курса</h3>
+                    <p>Реальные проекты от партнеров, стажировки в IT-компаниях</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-number">02</div>
+                    <h3>Современные лаборатории</h3>
+                    <p>Оборудование от лидеров IT-индустрии: Cisco, Microsoft, Apple</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-number">03</div>
+                    <h3>Международные сертификаты</h3>
+                    <p>Подготовка к получению Cisco CCNA, Microsoft MTA, AWS</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-number">04</div>
+                    <h3>Карьерный центр</h3>
+                    <p>Помощь в трудоустройстве, ярмарки вакансий, сопровождение выпускников</p>
+                </div>
+            </div>
+            <div class="cta-section">
+                <h3>Готовы стать частью IT-будущего?</h3>
+                <p>Присоединяйтесь к 1500+ студентам, которые уже строят свою карьеру в DigitalTech</p>
+                <a href="#contacts" class="btn btn-cta">Поступить сейчас</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Галерея (блок) -->
+    <section id="gallery" class="full-screen-block gallery-block">
+        <div class="block-content">
+            <h2 class="block-title">Жизнь в колледже</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item large" style="background-image: url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80');">
+                    <div class="gallery-overlay">
+                        <h3>Учебные лаборатории</h3>
+                    </div>
+                </div>
+                <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+                    <div class="gallery-overlay">
+                        <h3>Студенческие проекты</h3>
+                    </div>
+                </div>
+                <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1553877522-43269d4ea984?ixlib=rb-4.0.3&auto=format&fit=crop&w-800&q=80');">
+                    <div class="gallery-overlay">
+                        <h3>Хакатоны</h3>
+                    </div>
+                </div>
+                <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+                    <div class="gallery-overlay">
+                        <h3>IT-конференции</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты (блок) -->
+    <section id="contacts" class="full-screen-block contacts-block">
+        <div class="block-content">
+            <h2 class="block-title">Свяжитесь с нами</h2>
+            <div class="contacts-container">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Адрес</h4>
+                            <p>г. Москва, ул. Цифровая, д. 25<br>Корпус А, 3 этаж</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Телефон</h4>
+                            <p>+7 (495) 123-45-67<br>Приемная комиссия: +7 (495) 123-45-68</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@digitaltech.ru<br>admission@digitaltech.ru</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Часы работы</h4>
+                            <p>Пн-Пт: 9:00 - 18:00<br>Сб: 10:00 - 16:00</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-vk"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-telegram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Заявка на поступление</h3>
+                    <form id="admission-form">
+                        <div class="form-group">
+                            <input type="text" placeholder="ФИО" required>
+                            <input type="email" placeholder="Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Телефон" required>
+                            <select required>
+                                <option value="" disabled selected>Направление</option>
+                                <option value="dev">Разработка ПО</option>
+                                <option value="security">Кибербезопасность</option>
+                                <option value="network">Сетевые технологии</option>
+                                <option value="design">Дизайн</option>
+                            </select>
+                        </div>
+                        <textarea placeholder="Дополнительная информация" rows="4"></textarea>
+                        <div class="form-footer">
+                            <label class="checkbox">
+                                <input type="checkbox" required>
+                                <span>Согласен на обработку персональных данных</span>
+                            </label>
+                            <button type="submit" class="btn btn-submit">Отправить заявку</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <i class="fas fa-graduation-cap"></i>
+                <div>
+                    <h3>Колледж цифровых технологий</h3>
+                    <p>Образование будущего уже сегодня</p>
+                </div>
+            </div>
+            <div class="footer-nav">
+                <a href="#hero">Главная</a>
+                <a href="#about">О нас</a>
+                <a href="#programs">Направления</a>
+                <a href="#advantages">Преимущества</a>
+                <a href="#gallery">Галерея</a>
+                <a href="#contacts">Контакты</a>
+            </div>
+            <div class="footer-copyright">
+                <p>&copy; 2023 DigitalTech College. Все права защищены.</p>
+                <p>Лицензия на образовательную деятельность № 12345 от 12.03.2015</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
